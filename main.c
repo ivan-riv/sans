@@ -120,7 +120,7 @@ int main() {
     printf("_");
   }
   printf("\n");
-
+  // there's probably a better way to do this than if 1, else if 2 else
   if (lines == 1) {
     printf("< ");
     printf("%s", tokens[0]->buf);
@@ -184,6 +184,6 @@ int main() {
          "-____// /|   |\\ \\\\____-\n   '-.--'-'---'-'--.-'\n    /       .    "
          "   \\\n    |       /\\      |\n    '______'  '_____'\n    .-.  \\    "
          " /   .-.\n   (___\\o'     'o_/___)\n");
-  freeall();
+  freeall(); // most important
   return 0;
 }
